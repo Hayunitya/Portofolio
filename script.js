@@ -8,6 +8,9 @@ const sections = document.querySelectorAll("section");
 const navLinks = document.querySelectorAll("header nav a");
 const reveals = document.querySelectorAll(".reveal");
 
+const modal = document.getElementById("imageModal");
+const modalImg = document.getElementById("modalImg");
+const closeBtn = document.querySelector(".close-modal");
 
 // SPLASH SCREEN
 document.addEventListener("DOMContentLoaded", () => {
@@ -85,3 +88,22 @@ document.getElementById("email-link").addEventListener("click", e => {
         "_blank"
     );
 });
+
+// IMAGE MODAL
+document.querySelectorAll(".zoomable").forEach(img => {
+    img.addEventListener("click", () => {
+        modal.classList.add("show");
+        modalImg.src = img.src;
+        document.body.style.overflow = "hidden"; 
+    });
+});
+
+closeBtn.addEventListener("click", closeModal);
+modal.addEventListener("click", e => {
+    if (e.target === modal) closeModal();
+});
+
+function closeModal() {
+    modal.classList.remove("show");
+    document.body.style.overflow = "";
+}

@@ -59,15 +59,11 @@
 }
 
 @keyframes words {
-    25% {
+    34% {
         content: "Hello, I'm";
     }
 
-    50% {
-        content: "Bonjour, je m’appelle";
-    }
-
-    75% {
+    67% {
         content: "こんにちは、私は";
     }
 
