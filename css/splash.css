@@ -1,0 +1,29 @@
+#splash {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #000;
+    opacity: 0;
+    visibility: hidden;
+
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+    z-index: 9999;
+}
+
+#splash.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+#splash.hide {
+    opacity: 0;
+    visibility: hidden;
+}
+
+#splash img {
+    width: 120px;
+    animation: zoomIn 1.5s ease;
+}

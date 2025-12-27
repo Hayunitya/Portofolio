@@ -1,0 +1,103 @@
+/* HEADER */
+header {
+    position: fixed;
+    top: 1.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 92%;
+    padding: 1.2rem 3rem;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: linear-gradient(135deg,
+            rgba(255, 255, 255, 0.12),
+            rgba(255, 255, 255, 0.04));
+
+    backdrop-filter: blur(18px);
+    border-radius: 1.6rem;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+
+    box-shadow:
+        0 8px 32px rgba(0, 0, 0, 0.6),
+        inset 0 1px 0 rgba(255, 255, 255, 0.25);
+
+    z-index: 100;
+}
+
+/* LOGO */
+.logo img {
+    height: 34px;
+    transform: translateY(5px);
+    transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.logo:hover img {
+    transform: scale(1.15);
+    filter: drop-shadow(0 0 4px #a3d1e0);
+}
+
+/* NAVIGATION */
+nav a {
+    position: relative;
+    margin-left: 3.5rem;
+    font-size: 1.7rem;
+    color: #fff;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: #a3d1e0;
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after,
+nav a.active::after {
+    width: 100%;
+}
+
+nav a.active {
+    color: #a3d1e0;
+}
+
+/* SECTION GLOBAL */
+section {
+    min-height: 100vh;
+    padding: 8rem 9% 5rem;
+}
+
+section h1 {
+    margin-bottom: 2rem;
+    font-size: 6rem;
+    color: #a3d1e0;
+    font-family: "Christmas Buttermilk", cursive;
+}
+
+section h3 {
+    margin-top: 2rem;
+    font-size: 2.4rem;
+}
+
+section p {
+    max-width: 900px;
+    font-size: 2rem;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+.footer {
+    padding: 2rem 1rem;
+    text-align: center;
+    font-size: 1.4rem;
+    color: rgba(255, 255, 255, 0.7);
+
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
