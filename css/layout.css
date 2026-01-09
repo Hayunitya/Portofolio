@@ -348,7 +348,7 @@ section p {
     text-decoration: underline;
 }
 
-/* Project tags: pill-style, non-clickable */
+/* PROJECT TAGS */
 .project-tags {
     display: flex;
     gap: 0.8rem;

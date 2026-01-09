@@ -87,6 +87,14 @@
     text-decoration: none;
 }
 
+.social-icons-no a img {
+    transition: filter 0.3s ease;
+}
+
+.social-icons-no a:hover img {
+    filter: brightness(0);
+}
+
 .btn {
     display: inline-block;
     padding: 1rem 2.6rem;
