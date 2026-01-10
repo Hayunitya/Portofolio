@@ -72,8 +72,8 @@ section {
 }
 
 section h1 {
-    margin-bottom: 2rem;
-    font-size: 6rem;
+    margin-bottom: 3rem;
+    font-size: 8rem;
     color: #a3d1e0;
     font-family: "Christmas Buttermilk", cursive;
 }
@@ -348,7 +348,7 @@ section p {
     text-decoration: underline;
 }
 
-/* PROJECT TAGS */
+/* Project tags*/
 .project-tags {
     display: flex;
     gap: 0.8rem;

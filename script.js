@@ -6,7 +6,6 @@ const glass = document.querySelector(".menu-glass");
 
 const sections = document.querySelectorAll("section");
 const navLinks = document.querySelectorAll("header nav a");
-const reveals = document.querySelectorAll(".reveal");
 
 const modal = document.getElementById("imageModal");
 const modalImg = document.getElementById("modalImg");
@@ -20,6 +19,15 @@ document.addEventListener("DOMContentLoaded", () => {
     setTimeout(() => {
         splash.classList.replace("show", "hide");
     }, 2000);
+
+    // Initialize AOS after DOM is loaded
+    AOS.init({
+        duration: 800,
+        easing: 'ease-in-out', 
+        once: true, 
+        mirror: false,
+        offset: 100
+    });
 });
 
 // MENU TOGGLE
@@ -64,21 +72,6 @@ window.addEventListener("scroll", () => {
         );
     });
 });
-
-// REVEAL ANIMATION
-const observer = new IntersectionObserver(
-    entries => {
-        entries.forEach(entry => {
-            entry.target.classList.toggle(
-                "active",
-                entry.isIntersecting
-            );
-        });
-    },
-    { threshold: 0.25 }
-);
-
-reveals.forEach(el => observer.observe(el));
 
 // EMAIL LINK
 document.getElementById("email-link").addEventListener("click", e => {
