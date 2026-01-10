@@ -50,24 +50,3 @@
 .reveal p:nth-of-type(3) {
     transition-delay: 1.05s;
 }
-
-/* TYPING TEXT */
-.typing-text span::before {
-    content: "Halo, saya";
-    animation: words 15s infinite;
-    color: white;
-}
-
-@keyframes words {
-    34% {
-        content: "Hello, I'm";
-    }
-
-    67% {
-        content: "こんにちは、私は";
-    }
-
-    100% {
-        content: "안녕하세요, 저는";
-    }
-}
